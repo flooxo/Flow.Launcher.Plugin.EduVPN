@@ -1,0 +1,12 @@
+{
+  "ID": "e05b7c3a91f24d6888a2c6f41d7e9b30",
+  "ActionKeyword": "edu",
+  "Name": "eduVPN",
+  "Description": "Connect, switch or disconnect eduVPN profiles",
+  "Author": "flooxo",
+  "Version": "1.0.0",
+  "Language": "csharp",
+  "Website": "https://github.com/flooxo/Flow.Launcher.Plugin.EduVPN",
+  "ExecuteFileName": "Flow.Launcher.Plugin.EduVPN.dll",
+  "IcoPath": "Images\\eduvpn.png"
+}
